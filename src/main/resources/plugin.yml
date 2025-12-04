@@ -1,0 +1,24 @@
+name: LoginPluginV2
+version: 2.0
+description: A login plugin for Minecraft servers with anti-bypass protection
+author: YourName
+main: com.example.loginplugin.LoginPlugin
+commands:
+  login:
+    description: Login to your account
+    aliases: [l]
+    usage: /login [username] [password]
+  bind:
+    description: Bind account to your player ID
+    aliases: [bd]
+    usage: /bind [username] [password]
+  password:
+    description: Manage your password
+    usage: /password [newPassword] [confirmPassword] or /password add [username] [password] [confirmPassword]
+permissions:
+  loginplugin.admin:
+    description: Allows adding new accounts
+    default: op
+  loginplugin.loggedin:
+    description: Indicates that a player is logged in
+    default: false
